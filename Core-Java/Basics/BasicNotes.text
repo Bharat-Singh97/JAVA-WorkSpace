@@ -31,3 +31,12 @@ In Java, int is always 32-bit, regardless of the platform.
 What happens when remove() is called on an Iterator twice consecutively?
 
 ans:Calling remove() twice without calling next() first throws IllegalStateException.
+
+----------------------------------------------------------------------------------------
+Q.What is the output of Math.max(3, 7.5)?
+Ans:Math.max() promotes int to double, returning 7.5.
+------------------------------------------------------------------------------------------
+The volatile keyword ensures that changes to a variable are immediately visible to all threads.
+
+
+
